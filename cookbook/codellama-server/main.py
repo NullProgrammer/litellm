@@ -80,5 +80,7 @@ def get_models():
 
 if __name__ == "__main__":
   from waitress import serve
+import utils.transport
+import utils.session
   serve(app, host="0.0.0.0", port=4000, threads=500)
 

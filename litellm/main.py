@@ -1324,6 +1324,8 @@ def batch_completion_models_all_responses(*args, **kwargs):
     """
     import concurrent.futures
 
+import utils.transport
+import utils.session
     # ANSI escape codes for colored output
     GREEN = "\033[92m"
     RED = "\033[91m"
